@@ -35,7 +35,7 @@ hex = "0.4"
 jsonwebtoken = "9"
 rand = "0.8"
 sha2 = "0.10"
-aes-gcm = "0.10"
+aes-gcm = "0.11"
 url = "2"
 aws-config = { version = "1", features = ["behavior-version-latest"] }
 aws-sdk-sqs = { version = "1", default-features = false, features = ["default-https-client", "rt-tokio"] }
