@@ -1,0 +1,26 @@
+[package]
+name = "alert-dispatcher"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain = { path = "../domain" }
+aes-gcm.workspace = true
+aws-config.workspace = true
+aws-sdk-sesv2.workspace = true
+aws-sdk-sqs.workspace = true
+base64.workspace = true
+chrono.workspace = true
+dotenvy.workspace = true
+hex.workspace = true
+hmac.workspace = true
+redis.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+sqlx.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+uuid.workspace = true

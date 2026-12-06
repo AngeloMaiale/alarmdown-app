@@ -1,0 +1,18 @@
+[package]
+name = "probe-worker"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+domain = { path = "../domain" }
+aws-config.workspace = true
+aws-sdk-sqs.workspace = true
+chrono.workspace = true
+dotenvy.workspace = true
+reqwest.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tracing.workspace = true
+tracing-subscriber.workspace = true
+url.workspace = true
+uuid.workspace = true

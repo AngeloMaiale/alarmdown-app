@@ -1,0 +1,10 @@
+target/
+.git/
+.env
+.env.*
+graphify-out/
+docs/
+scripts/
+*.log
+.DS_Store
+Thumbs.db
