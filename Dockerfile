@@ -22,7 +22,7 @@ COPY crates ./crates
 RUN cargo build --release --locked --bin "${BIN_NAME}" \
     && cp "/app/target/release/${BIN_NAME}" /app/alarmdown-service
 
-FROM gcr.io/distroless/cc-debian12:nonroot AS runtime
+FROM gcr.io/distroless/cc-debian13:nonroot AS runtime
 WORKDIR /app
 COPY --from=builder /app/alarmdown-service /usr/local/bin/alarmdown-service
 COPY migrations ./migrations
